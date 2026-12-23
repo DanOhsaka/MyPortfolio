@@ -303,20 +303,9 @@
         const target = current || initialLink();
         current = target;
         markActive(target);
-
-        let introPlayed = false;
-        try {
-            introPlayed = sessionStorage.getItem('tabIntroPlayed') === '1';
-            sessionStorage.setItem('tabIntroPlayed', '1');
-        } catch (_) { /* ignore */ }
-
-        if (introPlayed) {
-            place(target);
-            ball.style.opacity = '1';
-            light(target, { recolor: false, ripple: false, sparks: false });
-            return;
-        }
-        bounceTo(target, null, { recolor: false, ripple: true });
+        place(target);
+        ball.style.opacity = '1';
+        light(target, { recolor: false, ripple: false, sparks: false });
     }
 
     current = initialLink();
