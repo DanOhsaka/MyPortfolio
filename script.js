@@ -101,8 +101,12 @@ function highlightNavLink() {
         
         if (navLink) {
             if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
-                navLinks.forEach(link => link.classList.remove('active'));
-                navLink.classList.add('active');
+                if (window.tabBar) {
+                    window.tabBar.setActive(navLink);
+                } else {
+                    navLinks.forEach(link => link.classList.remove('active'));
+                    navLink.classList.add('active');
+                }
             }
         }
     });

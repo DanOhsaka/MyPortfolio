@@ -11,7 +11,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
     <!-- Styles -->
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=20261222c">
     
     <style>
         .resume-container {
@@ -194,6 +194,9 @@
 
         }
     </style>
+<script type="importmap">
+        { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }
+    </script>
 </head>
 <body>
     <!-- Navigation -->
@@ -201,19 +204,14 @@
         <div class="nav-container">
             <a href="index.html" class="nav-logo">&lt;CU/&gt;</a>
             <ul class="nav-menu" id="nav-menu">
-                <li><a href="index.html#home" class="nav-link">Home</a></li>
-                <li><a href="index.html#about" class="nav-link">About</a></li>
-                <li><a href="resume.html" class="nav-link">Resume</a></li>
-                <li><a href="index.html#projects" class="nav-link">Projects</a></li>
-                <li><a href="index.html#skills" class="nav-link">Skills</a></li>
-                <li><a href="index.html#certifications" class="nav-link">Certifications</a></li>
-                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                <li><a href="index.html#home" class="nav-link" data-color="#ef4444" title="Home"><i class="fas fa-house" aria-hidden="true"></i><span class="nav-label">Home</span></a></li>
+                <li><a href="index.html#about" class="nav-link" data-color="#22d3ee" title="About"><i class="fas fa-user" aria-hidden="true"></i><span class="nav-label">About</span></a></li>
+                <li><a href="resume.html" class="nav-link active" data-color="#f472b6" title="Resume"><i class="fas fa-file-lines" aria-hidden="true"></i><span class="nav-label">Resume</span></a></li>
+                <li><a href="index.html#projects" class="nav-link" data-color="#a78bfa" title="Projects"><i class="fas fa-folder-open" aria-hidden="true"></i><span class="nav-label">Projects</span></a></li>
+                <li><a href="index.html#skills" class="nav-link" data-color="#34d399" title="Skills"><i class="fas fa-code" aria-hidden="true"></i><span class="nav-label">Skills</span></a></li>
+                <li><a href="index.html#certifications" class="nav-link" data-color="#fb923c" title="Certifications"><i class="fas fa-award" aria-hidden="true"></i><span class="nav-label">Certifications</span></a></li>
+                <li><a href="index.html#contact" class="nav-link" data-color="#60a5fa" title="Contact"><i class="fas fa-paper-plane" aria-hidden="true"></i><span class="nav-label">Contact</span></a></li>
             </ul>
-            <div class="hamburger" id="hamburger">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </div>
         </div>
     </nav>
 
@@ -263,7 +261,10 @@
         </div>
     </div>
 
-    <script src="script.js"></script>
+    <script src="tabbar.js?v=20261222c"></script>
+
+    <script type="module" src="bg3d.js?v=20261222c"></script>
+    <script src="script.js?v=20261222b"></script>
     <script>
         const resumeFrame = document.getElementById('resumeFrame');
         const resumeFallback = document.getElementById('resumeFallback');

@@ -5,6 +5,8 @@ Write-Host "Syncing portfolio files to root..."
 Copy-Item "portfolio\index.html" "." -Force
 Copy-Item "portfolio\styles.css" "." -Force
 Copy-Item "portfolio\script.js" "." -Force
+Copy-Item "portfolio\tabbar.js" "." -Force
+Copy-Item "portfolio\bg3d.js" "." -Force
 Copy-Item "portfolio\resume.html" "." -Force
 Copy-Item "portfolio\project.html" "." -Force
 Copy-Item "portfolio\project.js" "." -Force
