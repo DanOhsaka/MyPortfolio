@@ -282,7 +282,6 @@
 
             if (!samePageHash && wait > 0 && !e.metaKey && !e.ctrlKey && !e.shiftKey) {
                 e.preventDefault();
-                try { sessionStorage.setItem('tabNavigated', '1'); } catch (_) { /* ignore */ }
                 setTimeout(() => { window.location.href = href; }, wait + 260);
             }
         });
@@ -305,13 +304,13 @@
         current = target;
         markActive(target);
 
-        let justNavigated = false;
+        let introPlayed = false;
         try {
-            justNavigated = sessionStorage.getItem('tabNavigated') === '1';
-            sessionStorage.removeItem('tabNavigated');
+            introPlayed = sessionStorage.getItem('tabIntroPlayed') === '1';
+            sessionStorage.setItem('tabIntroPlayed', '1');
         } catch (_) { /* ignore */ }
 
-        if (justNavigated) {
+        if (introPlayed) {
             place(target);
             ball.style.opacity = '1';
             light(target, { recolor: false, ripple: false, sparks: false });
