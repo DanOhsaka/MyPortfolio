@@ -244,6 +244,20 @@ function setupProjectCards() {
     document.querySelectorAll('.project-card').forEach(attachProjectTilt);
 }
 
+// ===== Open a project's case study when its card is clicked =====
+function setupProjectCardLinks() {
+    const track = document.getElementById('projects-track');
+    if (!track) return;
+
+    // Delegated so carousel clones work too
+    track.addEventListener('click', (e) => {
+        if (e.target.closest('a')) return;
+        const card = e.target.closest('.project-card[data-project]');
+        if (!card) return;
+        window.location.href = `project.html?p=${encodeURIComponent(card.dataset.project)}`;
+    });
+}
+
 // ===== Projects horizontal carousel (keep card look, scroll RTL) =====
 function setupProjectsCarousel() {
     const viewport = document.getElementById('projects-carousel');
@@ -367,12 +381,10 @@ function setupProjectsCarousel() {
     }
 
     function onClickCapture(e) {
-        // Only block link navigation when the gesture was a drag
+        // A drag must never open a link or a project page
         if (!didDrag) return;
-        if (e.target.closest('a')) {
-            e.preventDefault();
-            e.stopPropagation();
-        }
+        e.preventDefault();
+        e.stopPropagation();
         didDrag = false;
     }
 
@@ -500,6 +512,7 @@ document.addEventListener('DOMContentLoaded', () => {
     setupMobileMenu();
     setupSmoothScroll();
     setupProjectCards();
+    setupProjectCardLinks();
     setupProjectsCarousel();
     setupContactForm();
     setupCopyEmail();

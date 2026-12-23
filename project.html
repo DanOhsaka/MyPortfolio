@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Project case study by Chukwuebuka Michael Umeh.">
+    <meta name="author" content="Chukwuebuka Michael Umeh">
+    <meta name="theme-color" content="#6366f1">
+
+    <title>Project | Chukwuebuka Michael Umeh</title>
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="styles.css?v=20261222">
+</head>
+<body class="case-study-body">
+    <div class="cs-progress" id="cs-progress" aria-hidden="true"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">&lt;CU/&gt;</a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html#home" class="nav-link">Home</a></li>
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="resume.html" class="nav-link">Resume</a></li>
+                <li><a href="index.html#projects" class="nav-link active">Projects</a></li>
+                <li><a href="index.html#skills" class="nav-link">Skills</a></li>
+                <li><a href="index.html#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="cs-page" id="case-study">
+        <div class="container">
+            <a href="index.html#projects" class="cs-back">
+                <i class="fas fa-arrow-left" aria-hidden="true"></i> All projects
+            </a>
+
+            <header class="cs-hero">
+                <p class="cs-eyebrow" id="cs-eyebrow"></p>
+                <h1 class="cs-title" id="cs-title"></h1>
+                <p class="cs-tagline" id="cs-tagline"></p>
+                <div class="cs-actions" id="cs-actions"></div>
+            </header>
+
+            <figure class="cs-preview" id="cs-preview">
+                <button type="button" class="cs-preview-image" id="cs-preview-open" aria-label="Enlarge project preview">
+                    <img id="cs-image" src="" alt="">
+                    <span class="cs-expand" aria-hidden="true"><i class="fas fa-expand"></i></span>
+                </button>
+                <figcaption class="cs-preview-caption">
+                    <span>Select the image for a closer look</span>
+                    <a href="#" id="cs-preview-link" target="_blank" rel="noopener noreferrer"></a>
+                </figcaption>
+            </figure>
+
+            <section class="cs-section" aria-labelledby="cs-built-with">
+                <h2 class="cs-label" id="cs-built-with">Built with</h2>
+                <ul class="cs-stack" id="cs-stack"></ul>
+            </section>
+
+            <section class="cs-section" aria-labelledby="cs-about-heading">
+                <h2 class="cs-heading" id="cs-about-heading">About the project</h2>
+                <p class="cs-timeline" id="cs-timeline"></p>
+                <p class="cs-about" id="cs-about"></p>
+
+                <h3 class="cs-label">What it does</h3>
+                <ol class="cs-features" id="cs-features"></ol>
+            </section>
+
+            <a href="#" class="cs-next" id="cs-next">
+                <span class="cs-next-text">
+                    <span class="cs-label">Next project</span>
+                    <span class="cs-next-title" id="cs-next-title"></span>
+                </span>
+                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+            </a>
+        </div>
+    </main>
+
+    <div class="cs-lightbox" id="cs-lightbox" role="dialog" aria-modal="true" aria-label="Project preview" hidden>
+        <button type="button" class="cs-lightbox-close" id="cs-lightbox-close" aria-label="Close preview">
+            <i class="fas fa-xmark" aria-hidden="true"></i>
+        </button>
+        <img id="cs-lightbox-image" src="" alt="">
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-social">
+                <a href="https://github.com/DanOhsaka" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/chukwuebuka-umeh-5b1932336/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <p class="footer-text">Designed & Built by Chukwuebuka Michael Umeh</p>
+            <p class="footer-copyright">&copy; 2026 All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script src="projects-data.js?v=20261222"></script>
+    <script src="script.js?v=20261222"></script>
+    <script src="project.js?v=20261222"></script>
+</body>
+</html>
